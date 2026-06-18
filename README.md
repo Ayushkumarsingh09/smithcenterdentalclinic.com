@@ -1,3 +1,7 @@
+# Live Website
+
+Live Demo: https://smithcenterdentalcliniccom.vercel.app
+
 # Smith Center Dental Clinic — Premium Redesign
 
 A modern, premium redesign of [smithcenterdentalclinic.com](https://www.smithcenterdentalclinic.com) built with Next.js 15, React 19, and Tailwind CSS 4.
